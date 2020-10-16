@@ -1,0 +1,1 @@
+If you want to translate the strings to your language, just fork the project, create a new file named `<YourLanguageNameInEnglish>.json` and copy the contents of `English.json` to it, translate it and send a pull request.
